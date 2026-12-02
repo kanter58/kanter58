@@ -9,7 +9,7 @@
 [![Windows Internals](https://img.shields.io/badge/Windows-Internals-1E1B4B?style=for-the-badge&logo=windows&logoColor=white)](https://learn.microsoft.com/en-us/windows/win32/)
 [![Reverse Engineering](https://img.shields.io/badge/Focus-Reverse%20Engineering-8B5CF6?style=for-the-badge)](#)
 
-*Building native tools that actually run on live binaries — PE/ELF internals, static & dynamic analysis, decompilation, and graphics hooks.*
+*Building native tools that actually run on live binaries — PE internals, static & dynamic analysis, decompilation, and graphics hooks.*
 
 </div>
 
@@ -43,19 +43,27 @@
 
 ### Featured Project
 
-<div align="center">
-  <a href="https://github.com/kanter58/kanter-re">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=kanter58&repo=kanter-re&bg_color=0D1117&border_color=27272A&title_color=A78BFA&icon_color=8B5CF6&text_color=D4D4D8" alt="kanter-re" />
-  </a>
-</div>
-
-> **[kanter-re](https://github.com/kanter58/kanter-re)** — Lightweight ~2 MB C++20 / DirectX 11 Windows x86/x64 & `.NET` reverse engineering suite unifying IDA-style disassembly & CFG, Ghidra-style Pseudo-C decompilation, dnSpy `.NET` CIL/C# inspection, x64dbg live debugging, ReClass struct inference, ScyllaHide user-mode stealth, PE dumping, and DIE entropy diagnostics.
+<table width="100%">
+  <tr>
+    <td width="110" align="center">
+      <a href="https://github.com/kanter58/kanter-re">
+        <img src="https://raw.githubusercontent.com/kanter58/kanter-re/main/assets/logo.jpg" width="90" alt="kanter-re" />
+      </a>
+    </td>
+    <td>
+      <a href="https://github.com/kanter58/kanter-re"><strong>kanter-re</strong></a><br/>
+      Lightweight ~2 MB C++20 / DirectX 11 Windows x86/x64 &amp; .NET reverse engineering suite unifying IDA-style disassembly &amp; CFG, Ghidra-style Pseudo-C decompilation, dnSpy .NET CIL/C# inspection, x64dbg live debugging, ReClass struct inference, ScyllaHide user-mode stealth, PE dumping, and DIE entropy diagnostics.<br/><br/>
+      <img src="https://img.shields.io/github/v/release/kanter58/kanter-re?style=flat-square&color=7C3AED&label=Release" />
+      <img src="https://img.shields.io/github/stars/kanter58/kanter-re?style=flat-square&color=8B5CF6" />
+      <img src="https://img.shields.io/github/repo-size/kanter58/kanter-re?style=flat-square&color=5B21B6" />
+    </td>
+  </tr>
+</table>
 
 ---
 
 ### GitHub Activity
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=kanter58&show_icons=true&bg_color=0D1117&border_color=27272A&title_color=A78BFA&icon_color=8B5CF6&text_color=D4D4D8&hide_title=false" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kanter58&layout=compact&bg_color=0D1117&border_color=27272A&title_color=A78BFA&text_color=D4D4D8" />
+  <img src="https://streak-stats.demolab.com?user=kanter58&theme=tokyonight&hide_border=true&background=0D1117&ring=8B5CF6&fire=A78BFA&currStreakLabel=A78BFA" alt="GitHub Streak" />
 </div>
